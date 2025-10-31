@@ -1,0 +1,46 @@
+/* Layout: sessão footer */
+.site-footer {
+  background-color: var(--color-blue-950);
+  padding: 4rem 0;
+}
+
+.footer-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.footer-nav-col li {
+  list-style: none;
+  margin-bottom: 1rem;
+  font-size: 18px;
+}
+
+.footer-nav-col li:last-child {
+  margin-bottom: 0;
+}
+
+.footer-nav-col a {
+  color: var(--color-white);
+  text-decoration: none;
+}
+
+.footer-cta a {
+  margin-bottom: 1rem;
+}
+
+.logo-light {
+  width: 200px;
+}
+
+.social-img {
+  width: 25px;
+}
+
+.social-links {
+  margin-top: 2rem;
+  list-style: none;
+  display: flex;
+  place-content: center;
+  gap: 1rem;
+}

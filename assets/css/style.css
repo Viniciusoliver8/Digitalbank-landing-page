@@ -1,0 +1,27 @@
+/* 1. Estrutura: Variáveis, resets e estilos globais de tags
+   2. Layout: Estilos das seções principais (header, footer, hero) e classes utilitárias 
+   3. Componentes: Estilos de "peças" reutilizáveis (botões, cards, menus)
+   */
+
+/* 1. BASE
+ (Variáveis, resets, estilos globais de tags) 
+ */
+@import url("./1-base/_variables.css");
+@import url("./1-base/_global.css");
+
+/* 2. LAYOUT
+ (Seções principais e classes utilitárias) 
+ */
+@import url("./2-layout/_utilities.css");
+@import url("./2-layout/_header.css");
+@import url("./2-layout/_hero.css");
+@import url("./2-layout/_features.css");
+@import url("./2-layout/_articles.css");
+@import url("./2-layout/_footer.css");
+
+/* 3. COMPONENTS
+ (Peças de UI reutilizáveis)
+ */
+@import url("./3-components/_buttons.css");
+@import url("./3-components/_cards.css");
+@import url("./3-components/_mobile-menu.css");

@@ -4,11 +4,11 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Digitalbank landing page</title>
-    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="./assets/css/style.css" />
   </head>
   <body>
     <header class="site-header">
-      <nav class="main-nav container">
+      <nav class="main-nav">
         <a href="/" class="logo" aria-label="Digitalbank homepage">
           <img src="./assets/images/logo-dark.svg" alt="Digitalbank" />
         </a>
@@ -21,12 +21,12 @@
           <li><a href="#">Careers</a></li>
         </ul>
 
-        <button class="btn-menu-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu">
+        <button class="btn-menu-toggle" aria-label="Open menu" id="btn-menu" aria-expanded="false" aria-controls="mobile-menu">
           <img class="icon-hamburger" src="./assets/images/icon-hamburger.svg" alt="" aria-hidden="true" />
           <img class="icon-close" src="./assets/images/icon-close.svg" alt="" aria-hidden="true" />
         </button>
 
-        <div class="mobile-menu" id="mobile-menu" hidden>
+        <div class="mobile-menu" id="mobile-menu">
           <ul>
             <li><a href="#">Home</a></li>
             <li><a href="#">About</a></li>
@@ -35,6 +35,7 @@
             <li><a href="#">Careers</a></li>
           </ul>
         </div>
+        <a href="#" class="btn btn-nav btn-primary"> Request Invite </a>
       </nav>
     </header>
 
@@ -42,6 +43,7 @@
       <section class="hero">
         <div class="hero-image-wrapper">
           <img class="hero-bg-mobile" src="./assets/images/bg-intro-mobile.svg" alt="" />
+          <img class="hero-bg-desktop" src="./assets/images/bg-intro-desktop.svg" alt="" />
           <img class="hero-mockups" src="./assets/images/image-mockups.png" alt="App mockups on mobile phones" />
         </div>
         <div class="hero-text-content container">
@@ -148,33 +150,33 @@
           <ul class="social-links">
             <li>
               <a href="#" aria-label="Visit our Facebook">
-                <img src="./assets/images/icon-facebook.svg" alt="" aria-hidden="true" />
+                <img class="social-img" src="./assets/images/icon-facebook.svg" alt="" aria-hidden="true" />
               </a>
             </li>
             <li>
               <a href="#" aria-label="Visit our YouTube">
-                <img src="./assets/images/icon-youtube.svg" alt="" aria-hidden="true" />
+                <img class="social-img" src="./assets/images/icon-youtube.svg" alt="" aria-hidden="true" />
               </a>
             </li>
             <li>
               <a href="#" aria-label="Visit our Twitter">
-                <img src="./assets/images/icon-twitter.svg" alt="" aria-hidden="true" />
+                <img class="social-img" src="./assets/images/icon-twitter.svg" alt="" aria-hidden="true" />
               </a>
             </li>
             <li>
               <a href="#" aria-label="Visit our Pinterest">
-                <img src="./assets/images/icon-pinterest.svg" alt="" aria-hidden="true" />
+                <img class="social-img" src="./assets/images/icon-pinterest.svg" alt="" aria-hidden="true" />
               </a>
             </li>
             <li>
               <a href="#" aria-label="Visit our Instagram">
-                <img src="./assets/images/icon-instagram.svg" alt="" aria-hidden="true" />
+                <img class="social-img" src="./assets/images/icon-instagram.svg" alt="" aria-hidden="true" />
               </a>
             </li>
           </ul>
         </div>
 
-        <nav class="footer-nav">
+        <nav>
           <ul class="footer-nav-col">
             <li><a href="#">About Us</a></li>
             <li><a href="#">Contact</a></li>
@@ -192,4 +194,5 @@
       </div>
     </footer>
   </body>
+  <script src="./assets/js/index.js"></script>
 </html>

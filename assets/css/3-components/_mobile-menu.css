@@ -1,0 +1,91 @@
+/* Componente: Mobile Menu 
+Estilos do menu overlay e do botão "hamburger"*/
+
+.mobile-menu {
+  position: absolute;
+  top: 100px;
+  left: 0;
+  right: 0;
+  bottom: 1;
+  margin: auto;
+
+  background-color: var(--color-white);
+  width: 90%;
+  max-width: 330px;
+  height: fit-content;
+  max-height: 80vh;
+  padding: 2.5rem 1.5rem;
+  border-radius: 8px;
+  box-shadow: 0 10px 20px var(--color-gray-600);
+  z-index: 9999;
+
+  /* Técnica de esconder, diferente di display:none adicionando uma transição suave */
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transition: opacity 0.3s ease, visibility 0.3s ease;
+}
+
+.mobile-menu.active {
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+}
+
+.mobile-menu ul {
+  list-style: none;
+  text-align: center;
+}
+
+.mobile-menu li {
+  margin-bottom: 1rem;
+}
+
+.mobile-menu a {
+  text-decoration: none;
+  color: var(--color-blue-950);
+  font-size: 1.25rem;
+  display: block;
+}
+
+.mobile-menu a:hover {
+  color: var(--color-cyan-400);
+}
+
+/* Logica de troca de ícone (hamburger/close) */
+
+.btn-menu-toggle {
+  background-color: transparent;
+  border: none;
+}
+
+.btn-menu-toggle .icon-close {
+  display: none;
+}
+
+.btn-menu-toggle .icon-hamburger {
+  display: block;
+}
+
+.btn-menu-toggle.active .icon-close {
+  display: block;
+}
+
+.btn-menu-toggle.active .icon-hamburger {
+  display: none;
+}
+
+.icon-hamburger {
+  width: 30px;
+}
+
+.icon-close {
+  width: 20px;
+}
+
+@media (min-width: 1024px) {
+  .mobile-menu,
+  .btn-menu-toggle {
+    display: none;
+  }
+}

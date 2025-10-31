@@ -1,0 +1,86 @@
+/* Layout: seção principal (Hero) 
+*/
+
+.hero {
+  background-color: var(--color-white);
+  width: 100%;
+}
+
+.hero-image-wrapper {
+  position: relative;
+  height: 400px;
+  width: 100%;
+}
+
+.hero-image-wrapper img {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+
+/* escondido para mobile */
+.hero-bg-desktop {
+  display: none;
+}
+
+/* empilhamento das imagens com z-index */
+.hero-bg-mobile {
+  display: block;
+  z-index: 1;
+}
+
+.hero-mockups {
+  z-index: 2;
+}
+
+.hero-bg-mobile,
+.hero-mockups,
+.hero-bg-desktop {
+  object-fit: cover;
+  object-position: bottom;
+}
+
+.hero-text-content .btn {
+  margin: 1rem 0 3.5rem 0;
+}
+
+@media (min-width: 1024px) {
+  .hero {
+    display: flex;
+    flex-direction: row-reverse;
+    align-items: center;
+    height: 500px;
+    background-color: var(--color-gray-50);
+    overflow-x: hidden; /* Impede que a imagem "vazada" crie scroll horizontal */
+  }
+
+  .hero-text-content {
+    text-align: start;
+    margin-left: 8rem;
+    width: 50%;
+  }
+
+  .hero-image-wrapper {
+    height: 500px;
+  }
+
+  .hero-image-wrapper > .hero-mockups {
+    height: 130%;
+    top: -30%;
+    left: 15%;
+    object-position: center;
+    max-width: 700px;
+  }
+
+  .hero-bg-mobile {
+    display: none;
+  }
+
+  .hero-image-wrapper > .hero-bg-desktop {
+    display: block;
+    z-index: 1;
+    left: 5%;
+  }
+}

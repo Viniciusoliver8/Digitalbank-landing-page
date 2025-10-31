@@ -1,0 +1,63 @@
+/* 
+Layout: sessão header
+Estilos do header e da navegação principal */
+
+.site-header {
+  background-color: var(--color-white);
+  padding: 1.25rem;
+  width: 100%;
+}
+
+.main-nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+}
+
+.logo img {
+  width: 160px;
+}
+
+.nav-links-desktop {
+  display: none;
+}
+
+@media (min-width: 1024px) {
+  .main-nav {
+    justify-content: space-around;
+  }
+
+  .nav-links-desktop {
+    display: flex;
+    list-style: none;
+    gap: 2rem;
+  }
+
+  .nav-links-desktop a {
+    text-decoration: none;
+    color: var(--color-gray-600);
+    position: relative;
+    padding-bottom: 2.3rem;
+  }
+
+  .nav-links-desktop a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 100%;
+    height: 6px;
+    background-color: var(--color-green-500);
+    transform: scaleX(0); /* Estado invisível */
+    transform-origin: left; /* Animação cresce da esquerda para a direita */
+    transition: transform 0.3s ease-out;
+  }
+
+  .nav-links-desktop a:hover::after {
+    transform: scaleX(1);
+  }
+  .nav-links-desktop a:hover {
+    color: var(--color-blue-950);
+  }
+}

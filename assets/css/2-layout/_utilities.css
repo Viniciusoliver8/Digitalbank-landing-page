@@ -1,0 +1,6 @@
+/* Classe container que é reutilizável */
+
+.container {
+  margin: 0 2rem;
+  text-align: center;
+}

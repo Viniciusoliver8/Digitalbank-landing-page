@@ -1,0 +1,28 @@
+/* Layout: sessão features */
+
+.features {
+  background-color: var(--color-gray-400);
+}
+
+.features-intro {
+  padding-top: 4rem;
+  font-size: 1.7rem;
+}
+
+.features-grid {
+  list-style: none;
+  padding: 2rem 0;
+}
+
+.feature-item {
+  font-size: 1.5rem;
+  padding-bottom: 1.5rem;
+}
+
+.feature-item h3 {
+  margin: 2.5rem 0 1rem 0;
+}
+
+.feature-item img {
+  width: 80px;
+}
