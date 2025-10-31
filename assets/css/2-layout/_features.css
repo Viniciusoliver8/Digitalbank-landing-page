@@ -26,3 +26,24 @@
 .feature-item img {
   width: 80px;
 }
+
+@media (min-width: 1024px) {
+  .features .container {
+    text-align: start;
+    margin-left: 6rem;
+  }
+
+  .features-grid {
+    display: flex;
+    gap: 3rem;
+    margin-right: 4rem;
+  }
+
+  .feature-item {
+    font-size: 1.3rem;
+  }
+
+  .features-intro {
+    width: 50%;
+  }
+}

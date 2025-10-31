@@ -10,6 +10,7 @@
   position: relative;
   height: 400px;
   width: 100%;
+  margin-bottom: 2rem;
 }
 
 .hero-image-wrapper img {
@@ -53,25 +54,32 @@
     align-items: center;
     height: 500px;
     background-color: var(--color-gray-50);
-    overflow-x: hidden; /* Impede que a imagem "vazada" crie scroll horizontal */
+    overflow: hidden; /* impede rolagem horizontal e vertical na sessão */
   }
 
   .hero-text-content {
     text-align: start;
-    margin-left: 8rem;
+    margin-left: 6rem;
     width: 50%;
+    margin-right: 5rem;
+    position: relative;
+    z-index: 3; /* para garantir que o texto fique sempre na frente */
   }
 
   .hero-image-wrapper {
     height: 500px;
+    margin-bottom: 0;
+    width: 50%;
   }
 
+  /* Celulares (Mockups) */
   .hero-image-wrapper > .hero-mockups {
     height: 130%;
     top: -30%;
     left: 15%;
     object-position: center;
     max-width: 700px;
+    width: auto;
   }
 
   .hero-bg-mobile {
@@ -81,6 +89,10 @@
   .hero-image-wrapper > .hero-bg-desktop {
     display: block;
     z-index: 1;
-    left: 5%;
+    height: 150%; /* Um pouco maior que os mockups para dar profundidade */
+    width: auto; /* Deixa a proporção correta */
+    min-width: 100%; /* Garante que cubra o wrapper */
+    top: -30%; /* Alinha com os mockups */
+    left: -10%; /* Um pouco à esquerda dos mockups, como no seu código */
   }
 }
